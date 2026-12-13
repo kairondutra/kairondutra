@@ -44,3 +44,12 @@ Sistema web desenvolvido em equipe durante a disciplina de Desenvolvimento de Pl
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,express,sqlite" height="32" alt="Tecnologias utilizadas">
 
 [Repositório](https://github.com/kairondutra/sabordecasa) • [Acessar aplicação](https://sabor-de-casa-zr7w.onrender.com)
+
+## Contato
+
+<a href="https://www.linkedin.com/in/kairondutra/">
+  <img src="https://skillicons.dev/icons?i=linkedin" height="32" alt="LinkedIn">
+</a>
+<a href="mailto:kairondutra@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" height="32" alt="E-mail">
+</a>
