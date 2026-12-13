@@ -26,3 +26,9 @@ Estudante de Análise e Desenvolvimento de Sistemas na Universidade de Fortaleza
 | Ferramentas | <img src="https://skillicons.dev/icons?i=vscode,postman" height="32" alt="Ferramentas"> |
 
 </div>
+
+## Atualmente estudando
+
+- 🌐 Redes de computadores — Cisco Networking Basics.
+- 💻 Desenvolvimento de software.
+- 📚 Inglês.
