@@ -32,3 +32,15 @@ Estudante de Análise e Desenvolvimento de Sistemas na Universidade de Fortaleza
 - 🌐 Redes de computadores — Cisco Networking Basics.
 - 💻 Desenvolvimento de software.
 - 📚 Inglês.
+
+## Projetos em destaque
+
+### Sabor de Casa
+
+Sistema web desenvolvido em equipe durante a disciplina de Desenvolvimento de Plataformas Web, no curso de Análise e Desenvolvimento de Sistemas da Unifor. O projeto é voltado ao gerenciamento de cardápios digitais de uma marmitaria, com controle de categorias, pratos, preços e disponibilidade.
+
+**Tecnologias utilizadas**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,nodejs,express,sqlite" height="32" alt="Tecnologias utilizadas">
+
+[Repositório](https://github.com/kairondutra/sabordecasa) • [Acessar aplicação](https://sabor-de-casa-zr7w.onrender.com)
