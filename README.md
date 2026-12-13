@@ -9,3 +9,20 @@ Estudante de Análise e Desenvolvimento de Sistemas na Universidade de Fortaleza
 - 🛠️ Desenvolvimento de projetos pessoais e acadêmicos.
 - 🌐 Interesse em redes e infraestrutura de TI.
 - 🚀 Em busca da primeira oportunidade profissional na área de tecnologia.
+
+## Tecnologias e ferramentas
+
+<div align=center>
+
+| Categoria | Tecnologias |
+|:---|:---:|
+| Linguagens | <img src="https://skillicons.dev/icons?i=js,ts,py,java" height="32" alt="Linguagens"> |
+| Front-end | <img src="https://skillicons.dev/icons?i=html,css,react" height="32" alt="Front-end"> |
+| Back-end | <img src="https://skillicons.dev/icons?i=nodejs,express" height="32" alt="Back-end"> |
+| Banco de dados | <img src="https://skillicons.dev/icons?i=postgres,mysql" height="32" alt="PostgreSQL e MySQL"> |
+| Versionamento | <img src="https://skillicons.dev/icons?i=git,github" height="32" alt="Versionamento"> |
+| Análise de dados | <img src="./assets/icons/powerbi.svg" height="32" alt="Power BI" title="Power BI"> |
+| Redes e infraestrutura | <img src="./assets/icons/network.svg" height="32" alt="Fundamentos de redes de computadores" title="Fundamentos de redes de computadores"> |
+| Ferramentas | <img src="https://skillicons.dev/icons?i=vscode,postman" height="32" alt="Ferramentas"> |
+
+</div>
